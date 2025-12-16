@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**Drmayuri/Drmayuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+📊 **Data Analyst | Power BI • Excel • SQL**  
+I turn raw data into actionable insights using dashboards, reports, and queries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 What I Do
+- Build interactive dashboards and reports in Power BI  
+- Analyze and organize data using Excel functions & pivot tables  
+- Write SQL queries to extract, clean, and analyze data  
+
+### 🛠️ Skills & Tools
+- Power BI (Data Modeling, Visualizations)  
+- Excel (Formulas, Pivot Tables, Data Cleaning)  
+- SQL (Joins, Subqueries, Aggregations)  
+- Data Analysis & Visualization 
+
+### 🌱 Currently Learning
+- Advanced SQL queries  
+- DAX optimization & performance tuning  
+
+### 🤝 Open to Collaborate
+- Data analytics & visualization projects  
+- Dashboard and reporting solutions 
+
+### ⚡ Fun Fact
+I enjoy turning complex datasets into simple, meaningful stories.
