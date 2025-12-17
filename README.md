@@ -1,4 +1,4 @@
-
+## Hi, I'm Mayuri
 
 📊 **Data Analyst | Power BI • Excel • SQL**  
 I turn raw data into actionable insights using dashboards, reports, and queries.
